@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glassmorphism Digital Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="clock-container">
+    <div class="clock-card">
+
+      <h1>Digital Clock</h1>
+      <p class="subtitle">Time is precious. Make every second count.</p>
+
+      <div class="analog-clock">
+        <div class="hand hour-hand" id="hourHand"></div>
+        <div class="hand minute-hand" id="minuteHand"></div>
+        <div class="hand second-hand" id="secondHand"></div>
+        <div class="center-dot"></div>
+      </div>
+
+      <div class="time" id="time">00:00:00</div>
+      <div class="ampm" id="ampm">AM</div>
+      <div class="date" id="date">Loading date...</div>
+
+      <button id="formatToggle">Switch to 24-hour</button>
+
+      <p class="footer">Designed with HTML, CSS & JavaScript</p>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
